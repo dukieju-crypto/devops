@@ -1,6 +1,6 @@
 # DevOps 프로젝트: Dukie's Little Garden
 
-- C반 / 202544901 / 만두하이
+- 202544901 / 만두하이
 
 ## 1. 개요
 방명록 앱을 Kubernetes에 배포하고 GitHub Actions와 Argo CD로 연결했습니다.
